@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\killua\\source\\repos\\WindowsFormsApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{58C5724A-FFB6-4FC4-878E-7119576BE7FE}|WindowsFormsApp2\\WindowsFormsApp2.csproj|c:\\users\\killua\\source\\repos\\windowsformsapp2\\windowsformsapp2\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{58C5724A-FFB6-4FC4-878E-7119576BE7FE}|WindowsFormsApp2\\WindowsFormsApp2.csproj|solutionrelative:windowsformsapp2\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58C5724A-FFB6-4FC4-878E-7119576BE7FE}|WindowsFormsApp2\\WindowsFormsApp2.csproj|c:\\users\\killua\\source\\repos\\windowsformsapp2\\windowsformsapp2\\usersclasses\\intoemailsending.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58C5724A-FFB6-4FC4-878E-7119576BE7FE}|WindowsFormsApp2\\WindowsFormsApp2.csproj|solutionrelative:windowsformsapp2\\usersclasses\\intoemailsending.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58C5724A-FFB6-4FC4-878E-7119576BE7FE}|WindowsFormsApp2\\WindowsFormsApp2.csproj|c:\\users\\killua\\source\\repos\\windowsformsapp2\\windowsformsapp2\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58C5724A-FFB6-4FC4-878E-7119576BE7FE}|WindowsFormsApp2\\WindowsFormsApp2.csproj|solutionrelative:windowsformsapp2\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58C5724A-FFB6-4FC4-878E-7119576BE7FE}|WindowsFormsApp2\\WindowsFormsApp2.csproj|c:\\users\\killua\\source\\repos\\windowsformsapp2\\windowsformsapp2\\usersclasses\\sendindemail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58C5724A-FFB6-4FC4-878E-7119576BE7FE}|WindowsFormsApp2\\WindowsFormsApp2.csproj|solutionrelative:windowsformsapp2\\usersclasses\\sendindemail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\killua\\source\\repos\\WindowsFormsApp2\\WindowsFormsApp2\\MainForm.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp2\\MainForm.cs",
+              "ToolTip": "C:\\Users\\killua\\source\\repos\\WindowsFormsApp2\\WindowsFormsApp2\\MainForm.cs",
+              "RelativeToolTip": "WindowsFormsApp2\\MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T20:12:24.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SendindEmail.cs",
+              "DocumentMoniker": "C:\\Users\\killua\\source\\repos\\WindowsFormsApp2\\WindowsFormsApp2\\UsersClasses\\SendindEmail.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp2\\UsersClasses\\SendindEmail.cs",
+              "ToolTip": "C:\\Users\\killua\\source\\repos\\WindowsFormsApp2\\WindowsFormsApp2\\UsersClasses\\SendindEmail.cs",
+              "RelativeToolTip": "WindowsFormsApp2\\UsersClasses\\SendindEmail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T19:38:28.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IntoEmailSending.cs",
+              "DocumentMoniker": "C:\\Users\\killua\\source\\repos\\WindowsFormsApp2\\WindowsFormsApp2\\UsersClasses\\IntoEmailSending.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp2\\UsersClasses\\IntoEmailSending.cs",
+              "ToolTip": "C:\\Users\\killua\\source\\repos\\WindowsFormsApp2\\WindowsFormsApp2\\UsersClasses\\IntoEmailSending.cs",
+              "RelativeToolTip": "WindowsFormsApp2\\UsersClasses\\IntoEmailSending.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T19:01:45.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\killua\\source\\repos\\WindowsFormsApp2\\WindowsFormsApp2\\MainForm.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp2\\MainForm.cs",
+              "ToolTip": "C:\\Users\\killua\\source\\repos\\WindowsFormsApp2\\WindowsFormsApp2\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WindowsFormsApp2\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T19:00:12.591Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
